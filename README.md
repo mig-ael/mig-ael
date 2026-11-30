@@ -1,6 +1,6 @@
 ### Migael
 
-Computer Science student working toward cybersecurity. I also teach a weekly Python class.
+Computer Science student working toward cybersecurity.
 
 **Projects**
 
